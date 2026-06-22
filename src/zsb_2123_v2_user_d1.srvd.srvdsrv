@@ -1,0 +1,5 @@
+@EndUserText.label: 'Service Definition for filE upload'
+define service ZSB_2123_V2_USER_D1 {
+  expose ZC_2123_USER1;
+  expose ZC_2123_USER_D1;
+}
